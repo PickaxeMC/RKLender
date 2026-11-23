@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "rklender:rk_biome_1",
+  "spawners": {
+    "type": "rklender:purple_creeper",
+    "weight": 20,
+    "minCount": 4,
+    "maxCount": 4
+  }
+}

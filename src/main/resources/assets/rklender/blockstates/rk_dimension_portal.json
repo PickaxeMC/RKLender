@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=z": {
+      "model": "rklender:block/rk_dimension_portal_ew"
+    },
+    "axis=x": {
+      "model": "rklender:block/rk_dimension_portal_ns"
+    }
+  }
+}

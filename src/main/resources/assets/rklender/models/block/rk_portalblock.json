@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "rklender:block/purpur_block",
+    "up": "rklender:block/purpur_block",
+    "north": "rklender:block/purpur_block",
+    "east": "rklender:block/purpur_block",
+    "south": "rklender:block/purpur_block",
+    "west": "rklender:block/purpur_block",
+    "particle": "rklender:block/purpur_block"
+  }
+}
