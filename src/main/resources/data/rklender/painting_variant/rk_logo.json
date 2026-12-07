@@ -1,0 +1,13 @@
+{
+  "asset_id": "rklender:rk_logo",
+  "height": 1,
+  "width": 1,
+  "title": {
+    "color": "yellow",
+    "translate": "painting.rklender.rk_logo.title"
+  },
+  "author": {
+    "color": "gray",
+    "translate": "painting.rklender.rk_logo.author"
+  }
+}

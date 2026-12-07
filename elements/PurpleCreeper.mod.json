@@ -29,7 +29,7 @@
     "mountedYOffset": 0.0,
     "hasSpawnEgg": true,
     "spawnEggBaseColor": {
-      "value": -1,
+      "value": -65281,
       "falpha": 0.0
     },
     "spawnEggDotColor": {
@@ -38,7 +38,8 @@
     },
     "spawnEggTexture": "",
     "creativeTabs": [
-      "MISC"
+      "MISC",
+      "CUSTOM:RKTab"
     ],
     "isBoss": false,
     "bossBarColor": "PINK",
@@ -110,8 +111,8 @@
     "doesDespawnWhenIdle": true,
     "spawningProbability": 20,
     "mobSpawningType": "monster",
-    "minNumberOfMobsPerGroup": 4,
-    "maxNumberOfMobsPerGroup": 4,
+    "minNumberOfMobsPerGroup": 5,
+    "maxNumberOfMobsPerGroup": 10,
     "restrictionBiomes": [
       "CUSTOM:RKBiome1"
     ],

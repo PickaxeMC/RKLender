@@ -1,0 +1,227 @@
+{
+  "mod_elements": [
+    {
+      "name": "PurpleCreeper",
+      "type": "livingentity",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "purple_creeper",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/rklender/models/item/purple_creeper_spawn_egg.json",
+          "src/main/java/net/pickaxemc/rklender/client/renderer/PurpleCreeperRenderer.java",
+          "src/main/resources/data/rklender/neoforge/biome_modifier/purple_creeper_biome_modifier.json",
+          "src/main/java/net/pickaxemc/rklender/entity/PurpleCreeperEntity.java",
+          "src/main/resources/assets/rklender/items/purple_creeper_spawn_egg.json"
+        ]
+      }
+    },
+    {
+      "name": "RKBiome1",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rk_biome_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/rklender/worldgen/placed_feature/rk_biome_1_tree.json",
+          "src/main/resources/data/rklender/worldgen/biome/rk_biome_1.json",
+          "src/main/resources/data/rklender/worldgen/configured_feature/rk_biome_1_tree.json"
+        ]
+      }
+    },
+    {
+      "name": "RKDimension",
+      "type": "dimension",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rk_dimension",
+      "metadata": {
+        "files": [
+          "src/main/java/net/pickaxemc/rklender/item/RKDimensionItem.java",
+          "src/main/resources/data/rklender/dimension/rk_dimension.json",
+          "src/main/resources/assets/rklender/models/block/rk_dimension_portal_ew.json",
+          "src/main/java/net/pickaxemc/rklender/world/teleporter/RKDimensionPortalShape.java",
+          "src/main/java/net/pickaxemc/rklender/block/RKDimensionPortalBlock.java",
+          "src/main/resources/assets/rklender/models/block/rk_dimension_portal_ns.json",
+          "src/main/java/net/pickaxemc/rklender/world/teleporter/RKDimensionTeleporter.java",
+          "src/main/resources/data/rklender/timeline/rk_dimension_effects.json",
+          "src/main/resources/assets/rklender/items/rk_dimension.json",
+          "src/main/resources/data/rklender/dimension_type/rk_dimension.json",
+          "src/main/resources/assets/rklender/blockstates/rk_dimension_portal.json",
+          "src/main/resources/assets/rklender/models/item/rk_dimension.json"
+        ]
+      }
+    },
+    {
+      "name": "RKPortalblock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rk_portalblock",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/rklender/models/item/rk_portalblock.json",
+          "src/main/resources/assets/rklender/blockstates/rk_portalblock.json",
+          "src/main/java/net/pickaxemc/rklender/block/RKPortalblockBlock.java",
+          "src/main/resources/assets/rklender/items/rk_portalblock.json",
+          "src/main/resources/assets/rklender/models/block/rk_portalblock.json",
+          "src/main/resources/data/rklender/loot_table/blocks/rk_portalblock.json"
+        ]
+      }
+    },
+    {
+      "name": "RKDimensionadvancement1",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rk_dimensionadvancement_1",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/rklender/advancement/rk_dimensionadvancement_1.json"
+        ]
+      }
+    },
+    {
+      "name": "RKLogo",
+      "type": "painting",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rk_logo",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/rklender/painting_variant/rk_logo.json"
+        ]
+      }
+    },
+    {
+      "name": "RKTab",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rk_tab",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "RKPortalblockcraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rk_portalblockcraft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/rklender/recipe/rk_portalblockcraft.json"
+        ]
+      }
+    },
+    {
+      "name": "RKIgnitercraft",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rk_ignitercraft",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/rklender/recipe/rk_ignitercraft.json"
+        ]
+      }
+    },
+    {
+      "name": "Slimefluid",
+      "type": "fluid",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "slimefluid",
+      "metadata": {
+        "files": [
+          "src/main/java/net/pickaxemc/rklender/fluid/types/SlimefluidFluidType.java",
+          "src/main/resources/assets/rklender/items/slimefluid_bucket.json",
+          "src/main/resources/assets/rklender/blockstates/slimefluid.json",
+          "src/main/java/net/pickaxemc/rklender/item/SlimefluidItem.java",
+          "src/main/resources/assets/rklender/models/item/slimefluid_bucket.json",
+          "src/main/java/net/pickaxemc/rklender/fluid/SlimefluidFluid.java",
+          "src/main/java/net/pickaxemc/rklender/client/fluid/SlimefluidFluidExtension.java",
+          "src/main/java/net/pickaxemc/rklender/block/SlimefluidBlock.java",
+          "src/main/resources/assets/rklender/models/block/slimefluid.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "PAINTING_VARIANTS:minecraft:placeable": [
+      "~RKLogo@CUSTOM:RKLogo"
+    ],
+    "BLOCKS:minecraft:overworld_carver_replaceables": [
+      "~RKDimension@Blocks.AMETHYST_BLOCK",
+      "~RKDimension@Blocks.STONE#0",
+      "~RKDimension@Blocks.COBBLED_DEEPSLATE"
+    ],
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~RKPortalblock@CUSTOM:RKPortalblock"
+    ],
+    "BLOCKS:minecraft:replaceable": [
+      "~Slimefluid@CUSTOM:Slimefluid"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.rklender.purple_creeper_spawn_egg": "Purple Creeper Spawn Egg",
+      "entity.rklender.purple_creeper": "Purple Creeper",
+      "biome.rklender.rk_biome_1": "RK Biome 1",
+      "item.rklender.rk_portalblock": "RK Portalblock",
+      "item.rklender.rk_dimension": "RK Dimension Portal Igniter",
+      "advancements.rk_dimensionadvancement_1.title": "Welcome to RK World !",
+      "advancements.rk_dimensionadvancement_1.descr": "Go to the RK Dimension",
+      "painting.rklender.rk_logo.title": "RK Logo",
+      "painting.rklender.rk_logo.author": "Isax82",
+      "item_group.rklender.rk_tab": "RK Tab",
+      "fluid.rklender.slimefluid": "Liquid Slime",
+      "block.rklender.slimefluid": "Liquid Slime",
+      "item.rklender.slimefluid_bucket": "Liquid Slime Bucket",
+      "fluid_type.rklender.slimefluid": "Liquid Slime"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/pickaxemc/rklender/init/RklenderModFluids.java",
+      "src/main/java/net/pickaxemc/rklender/init/RklenderModFluidTypes.java",
+      "src/main/java/net/pickaxemc/rklender/init/RklenderModBlocks.java",
+      "src/main/java/net/pickaxemc/rklender/init/RklenderModItems.java",
+      "src/main/java/net/pickaxemc/rklender/init/RklenderModEntityRenderers.java",
+      "src/main/java/net/pickaxemc/rklender/init/RklenderModEntities.java",
+      "src/main/java/net/pickaxemc/rklender/init/RklenderModTabs.java",
+      "src/main/resources/META-INF/accesstransformer.cfg",
+      "src/main/java/net/pickaxemc/rklender/RklenderMod.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/pack.mcmeta"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "rklender",
+    "modName": "RKLender",
+    "version": "1.0.0",
+    "description": "A complete mod with a dimension and new mobs",
+    "author": "Isax - PickaxeMC",
+    "websiteURL": "https://github.com/PickaxeMC/RKLender",
+    "license": "GNU General Public License version 3 (GPLv3)",
+    "serverSideOnly": false,
+    "modPicture": "logo",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-26.1.2",
+    "credits": "PickaxeMC Group - https://github.com/PickaxeMC",
+    "modElementsPackage": "net.pickaxemc.rklender"
+  },
+  "mcreatorVersion": 202600233518
+}

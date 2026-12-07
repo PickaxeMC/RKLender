@@ -3,6 +3,7 @@
  */
 package net.pickaxemc.rklender.init;
 
+import net.pickaxemc.rklender.block.SlimefluidBlock;
 import net.pickaxemc.rklender.block.RKPortalblockBlock;
 import net.pickaxemc.rklender.block.RKDimensionPortalBlock;
 import net.pickaxemc.rklender.RklenderMod;
@@ -19,9 +20,11 @@ public class RklenderModBlocks {
 	public static final DeferredRegister.Blocks REGISTRY = DeferredRegister.createBlocks(RklenderMod.MODID);
 	public static final DeferredBlock<Block> RK_DIMENSION_PORTAL;
 	public static final DeferredBlock<Block> RK_PORTALBLOCK;
+	public static final DeferredBlock<Block> SLIMEFLUID;
 	static {
 		RK_DIMENSION_PORTAL = register("rk_dimension_portal", RKDimensionPortalBlock::new);
 		RK_PORTALBLOCK = register("rk_portalblock", RKPortalblockBlock::new);
+		SLIMEFLUID = register("slimefluid", SlimefluidBlock::new);
 	}
 
 	// Start of user code block custom blocks

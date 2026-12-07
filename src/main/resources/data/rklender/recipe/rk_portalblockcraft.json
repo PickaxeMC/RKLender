@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "b",
+    "a"
+  ],
+  "key": {
+    "a": "minecraft:blaze_powder",
+    "b": "minecraft:purpur_block"
+  },
+  "result": {
+    "id": "rklender:rk_portalblock",
+    "count": 1
+  }
+}

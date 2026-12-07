@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    " ",
+    "b"
+  ],
+  "key": {
+    "a": "minecraft:breeze_rod",
+    "b": "rklender:rk_portalblock"
+  },
+  "result": {
+    "id": "rklender:rk_dimension",
+    "count": 1
+  }
+}

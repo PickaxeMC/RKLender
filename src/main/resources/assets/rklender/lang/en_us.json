@@ -5,5 +5,12 @@
   "item.rklender.rk_portalblock": "RK Portalblock",
   "item.rklender.rk_dimension": "RK Dimension Portal Igniter",
   "advancements.rk_dimensionadvancement_1.title": "Welcome to RK World !",
-  "advancements.rk_dimensionadvancement_1.descr": "Go to the RK Dimension"
+  "advancements.rk_dimensionadvancement_1.descr": "Go to the RK Dimension",
+  "painting.rklender.rk_logo.title": "RK Logo",
+  "painting.rklender.rk_logo.author": "Isax82",
+  "item_group.rklender.rk_tab": "RK Tab",
+  "fluid.rklender.slimefluid": "Liquid Slime",
+  "block.rklender.slimefluid": "Liquid Slime",
+  "item.rklender.slimefluid_bucket": "Liquid Slime Bucket",
+  "fluid_type.rklender.slimefluid": "Liquid Slime"
 }

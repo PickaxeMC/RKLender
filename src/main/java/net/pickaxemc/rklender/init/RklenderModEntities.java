@@ -1,6 +1,3 @@
-/*
- *    MCreator note: This file will be REGENERATED on each build.
- */
 package net.pickaxemc.rklender.init;
 
 import net.pickaxemc.rklender.entity.PurpleCreeperEntity;
@@ -26,7 +23,9 @@ public class RklenderModEntities {
 	public static final DeferredHolder<EntityType<?>, EntityType<PurpleCreeperEntity>> PURPLE_CREEPER = register("purple_creeper",
 			EntityType.Builder.<PurpleCreeperEntity>of(PurpleCreeperEntity::new, MobCategory.MONSTER).setShouldReceiveVelocityUpdates(true).setTrackingRange(64).setUpdateInterval(3)
 
-					.notInPeaceful().sized(0.6f, 1.7f));
+					.notInPeaceful().sized(0.6f, 1.7f)
+
+	);
 
 	// Start of user code block custom entities
 	// End of user code block custom entities

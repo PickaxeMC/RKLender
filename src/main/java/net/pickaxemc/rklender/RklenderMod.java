@@ -3,10 +3,7 @@ package net.pickaxemc.rklender;
 import org.apache.logging.log4j.Logger;
 import org.apache.logging.log4j.LogManager;
 
-import net.pickaxemc.rklender.init.RklenderModTabs;
-import net.pickaxemc.rklender.init.RklenderModItems;
-import net.pickaxemc.rklender.init.RklenderModEntities;
-import net.pickaxemc.rklender.init.RklenderModBlocks;
+import net.pickaxemc.rklender.init.*;
 
 import net.neoforged.neoforge.network.registration.PayloadRegistrar;
 import net.neoforged.neoforge.network.handling.IPayloadHandler;
@@ -55,6 +52,8 @@ public class RklenderMod {
 		RklenderModItems.REGISTRY.register(modEventBus);
 		RklenderModEntities.REGISTRY.register(modEventBus);
 		RklenderModTabs.REGISTRY.register(modEventBus);
+		RklenderModFluids.REGISTRY.register(modEventBus);
+		RklenderModFluidTypes.REGISTRY.register(modEventBus);
 		// Start of user code block mod init
 		// End of user code block mod init
 	}

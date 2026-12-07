@@ -57,7 +57,8 @@
       "fixedValue": []
     },
     "creativeTabs": [
-      "TOOLS"
+      "TOOLS",
+      "CUSTOM:RKTab"
     ],
     "texture": "minecraft:breeze_rod",
     "portalTexture": "minecraft:purple_stained_glass",
