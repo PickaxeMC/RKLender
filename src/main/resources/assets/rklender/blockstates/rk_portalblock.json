@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "rklender:block/rk_portalblock"
+    }
+  }
+}

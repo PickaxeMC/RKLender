@@ -1,0 +1,9 @@
+# Minecraft test version
+run/
+
+# Builds
+build/
+
+# Local configuartion
+.vscode/
+.eclipse/

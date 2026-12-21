@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "id": "rklender:rk_portalblock"
+    },
+    "title": {
+      "translate": "advancements.rk_dimensionadvancement_1.title"
+    },
+    "description": {
+      "translate": "advancements.rk_dimensionadvancement_1.descr"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "rk_dimensionadvancement_1_0": {
+      "trigger": "minecraft:changed_dimension",
+      "conditions": {
+        "to": "rklender:rk_dimension"
+      }
+    }
+  },
+  "parent": "minecraft:adventure/adventuring_time"
+}
